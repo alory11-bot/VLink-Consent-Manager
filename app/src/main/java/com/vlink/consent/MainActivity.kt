@@ -124,9 +124,9 @@ class MainActivity : ComponentActivity() {
                     ) { Text("V", color = Color.White, fontWeight = FontWeight.Black, style = MaterialTheme.typography.headlineMedium) }
                     Column(Modifier.weight(1f)) {
                         Text("VLink", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.ExtraBold, color = Color.White)
-                        Text("DEVICE TRUST & CONTROL  •  مدیریت امن دستگاه", style = MaterialTheme.typography.labelSmall, color = Color(0xFFB9C9E0))
+                        Text("DEVICE TRUST & CONTROL  Ã¢â‚¬Â¢  Ã™â€¦Ã˜Â¯Ã›Å’Ã˜Â±Ã›Å’Ã˜Âª Ã˜Â§Ã™â€¦Ã™â€  Ã˜Â¯Ã˜Â³Ã˜ÂªÃšÂ¯Ã˜Â§Ã™â€¡", style = MaterialTheme.typography.labelSmall, color = Color(0xFFB9C9E0))
                     }
-                    StatusPill(if (consent) "رضایت فعال" else "بدون اتصال", if (consent) Mint else Amber)
+                    StatusPill(if (consent) "Ã˜Â±Ã˜Â¶Ã˜Â§Ã›Å’Ã˜Âª Ã™ÂÃ˜Â¹Ã˜Â§Ã™â€ž" else "Ã˜Â¨Ã˜Â¯Ã™Ë†Ã™â€  Ã˜Â§Ã˜ÂªÃ˜ÂµÃ˜Â§Ã™â€ž", if (consent) Mint else Amber)
                 }
 
                 Card(
@@ -139,23 +139,23 @@ class MainActivity : ComponentActivity() {
                     ).border(1.dp, Color(0x44FFFFFF), RoundedCornerShape(26.dp))
                 ) {
                     Column(Modifier.fillMaxWidth().padding(20.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                        Text(if (role == "controller") "مرکز کنترل مستر" else if (role == "companion") "پنل همراه اسلیو" else "مدیریت ارتباط دستگاه‌ها", color = Color.White, fontWeight = FontWeight.Bold, style = MaterialTheme.typography.headlineSmall)
+                        Text(if (role == "controller") "Ã™â€¦Ã˜Â±ÃšÂ©Ã˜Â² ÃšÂ©Ã™â€ Ã˜ÂªÃ˜Â±Ã™â€ž Ã™â€¦Ã˜Â³Ã˜ÂªÃ˜Â±" else if (role == "companion") "Ã™Â¾Ã™â€ Ã™â€ž Ã™â€¡Ã™â€¦Ã˜Â±Ã˜Â§Ã™â€¡ Ã˜Â§Ã˜Â³Ã™â€žÃ›Å’Ã™Ë†" else "Ã™â€¦Ã˜Â¯Ã›Å’Ã˜Â±Ã›Å’Ã˜Âª Ã˜Â§Ã˜Â±Ã˜ÂªÃ˜Â¨Ã˜Â§Ã˜Â· Ã˜Â¯Ã˜Â³Ã˜ÂªÃšÂ¯Ã˜Â§Ã™â€¡Ã¢â‚¬Å’Ã™â€¡Ã˜Â§", color = Color.White, fontWeight = FontWeight.Bold, style = MaterialTheme.typography.headlineSmall)
                         Text(
-                            if (role == "controller") "دعوت و مدیریت دستگاه‌های همراه در یک فضای امن و شفاف." else if (role == "companion") "وضعیت مشارکت و رضایت دستگاه در اختیار صاحب آن باقی می‌ماند." else "اتصال امن، کنترل شفاف و اختیار همیشگی صاحب دستگاه.",
+                            if (role == "controller") "Ã˜Â¯Ã˜Â¹Ã™Ë†Ã˜Âª Ã™Ë† Ã™â€¦Ã˜Â¯Ã›Å’Ã˜Â±Ã›Å’Ã˜Âª Ã˜Â¯Ã˜Â³Ã˜ÂªÃšÂ¯Ã˜Â§Ã™â€¡Ã¢â‚¬Å’Ã™â€¡Ã˜Â§Ã›Å’ Ã™â€¡Ã™â€¦Ã˜Â±Ã˜Â§Ã™â€¡ Ã˜Â¯Ã˜Â± Ã›Å’ÃšÂ© Ã™ÂÃ˜Â¶Ã˜Â§Ã›Å’ Ã˜Â§Ã™â€¦Ã™â€  Ã™Ë† Ã˜Â´Ã™ÂÃ˜Â§Ã™Â." else if (role == "companion") "Ã™Ë†Ã˜Â¶Ã˜Â¹Ã›Å’Ã˜Âª Ã™â€¦Ã˜Â´Ã˜Â§Ã˜Â±ÃšÂ©Ã˜Âª Ã™Ë† Ã˜Â±Ã˜Â¶Ã˜Â§Ã›Å’Ã˜Âª Ã˜Â¯Ã˜Â³Ã˜ÂªÃšÂ¯Ã˜Â§Ã™â€¡ Ã˜Â¯Ã˜Â± Ã˜Â§Ã˜Â®Ã˜ÂªÃ›Å’Ã˜Â§Ã˜Â± Ã˜ÂµÃ˜Â§Ã˜Â­Ã˜Â¨ Ã˜Â¢Ã™â€  Ã˜Â¨Ã˜Â§Ã™â€šÃ›Å’ Ã™â€¦Ã›Å’Ã¢â‚¬Å’Ã™â€¦Ã˜Â§Ã™â€ Ã˜Â¯." else "Ã˜Â§Ã˜ÂªÃ˜ÂµÃ˜Â§Ã™â€ž Ã˜Â§Ã™â€¦Ã™â€ Ã˜Å’ ÃšÂ©Ã™â€ Ã˜ÂªÃ˜Â±Ã™â€ž Ã˜Â´Ã™ÂÃ˜Â§Ã™Â Ã™Ë† Ã˜Â§Ã˜Â®Ã˜ÂªÃ›Å’Ã˜Â§Ã˜Â± Ã™â€¡Ã™â€¦Ã›Å’Ã˜Â´ÃšÂ¯Ã›Å’ Ã˜ÂµÃ˜Â§Ã˜Â­Ã˜Â¨ Ã˜Â¯Ã˜Â³Ã˜ÂªÃšÂ¯Ã˜Â§Ã™â€¡.",
                             color = Color(0xFFD8E2F0), style = MaterialTheme.typography.bodyMedium
                         )
                         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                            MetricChip("۳۰", "رویداد اخیر")
-                            MetricChip("۵ دقیقه", "اعتبار دعوت")
+                            MetricChip("Ã›Â³Ã›Â°", "Ã˜Â±Ã™Ë†Ã›Å’Ã˜Â¯Ã˜Â§Ã˜Â¯ Ã˜Â§Ã˜Â®Ã›Å’Ã˜Â±")
+                            MetricChip("Ã›Âµ Ã˜Â¯Ã™â€šÃ›Å’Ã™â€šÃ™â€¡", "Ã˜Â§Ã˜Â¹Ã˜ÂªÃ˜Â¨Ã˜Â§Ã˜Â± Ã˜Â¯Ã˜Â¹Ã™Ë†Ã˜Âª")
                         }
                     }
                 }
 
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    PageChip("خانه", selectedPage == "home", Modifier.weight(1f)) { selectedPage = "home" }
-                    PageChip("اتصال", selectedPage == "link", Modifier.weight(1f)) { selectedPage = "link" }
-                    PageChip("رویدادها", selectedPage == "events", Modifier.weight(1f)) { selectedPage = "events" }
-                    PageChip("درباره", selectedPage == "about", Modifier.weight(1f)) { selectedPage = "about" }
+                    PageChip("Ã˜Â®Ã˜Â§Ã™â€ Ã™â€¡", selectedPage == "home", Modifier.weight(1f)) { selectedPage = "home" }
+                    PageChip("Ã˜Â§Ã˜ÂªÃ˜ÂµÃ˜Â§Ã™â€ž", selectedPage == "link", Modifier.weight(1f)) { selectedPage = "link" }
+                    PageChip("Ã˜Â±Ã™Ë†Ã›Å’Ã˜Â¯Ã˜Â§Ã˜Â¯Ã™â€¡Ã˜Â§", selectedPage == "events", Modifier.weight(1f)) { selectedPage = "events" }
+                    PageChip("Ã˜Â¯Ã˜Â±Ã˜Â¨Ã˜Â§Ã˜Â±Ã™â€¡", selectedPage == "about", Modifier.weight(1f)) { selectedPage = "about" }
                 }
 
                 when (selectedPage) {
@@ -163,18 +163,18 @@ class MainActivity : ComponentActivity() {
                         GlassPanel {
                             Row(Modifier.fillMaxWidth().padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
                                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                                    Text(if (role == "controller") "حالت مستر" else "حالت اسلیو", color = Color.White, fontWeight = FontWeight.Bold)
-                                    Text(if (role == "controller") "مدیریت دعوت‌ها و دستگاه‌های همراه" else "پیوستن آگاهانه به یک کنترل‌کننده", color = Color(0xFFB9C9E0), style = MaterialTheme.typography.bodySmall)
+                                    Text(if (role == "controller") "Ã˜Â­Ã˜Â§Ã™â€žÃ˜Âª Ã™â€¦Ã˜Â³Ã˜ÂªÃ˜Â±" else "Ã˜Â­Ã˜Â§Ã™â€žÃ˜Âª Ã˜Â§Ã˜Â³Ã™â€žÃ›Å’Ã™Ë†", color = Color.White, fontWeight = FontWeight.Bold)
+                                    Text(if (role == "controller") "Ã™â€¦Ã˜Â¯Ã›Å’Ã˜Â±Ã›Å’Ã˜Âª Ã˜Â¯Ã˜Â¹Ã™Ë†Ã˜ÂªÃ¢â‚¬Å’Ã™â€¡Ã˜Â§ Ã™Ë† Ã˜Â¯Ã˜Â³Ã˜ÂªÃšÂ¯Ã˜Â§Ã™â€¡Ã¢â‚¬Å’Ã™â€¡Ã˜Â§Ã›Å’ Ã™â€¡Ã™â€¦Ã˜Â±Ã˜Â§Ã™â€¡" else "Ã™Â¾Ã›Å’Ã™Ë†Ã˜Â³Ã˜ÂªÃ™â€  Ã˜Â¢ÃšÂ¯Ã˜Â§Ã™â€¡Ã˜Â§Ã™â€ Ã™â€¡ Ã˜Â¨Ã™â€¡ Ã›Å’ÃšÂ© ÃšÂ©Ã™â€ Ã˜ÂªÃ˜Â±Ã™â€žÃ¢â‚¬Å’ÃšÂ©Ã™â€ Ã™â€ Ã˜Â¯Ã™â€¡", color = Color(0xFFB9C9E0), style = MaterialTheme.typography.bodySmall)
                                 }
-                                OutlinedButton(onClick = { showRolePicker = true }, shape = RoundedCornerShape(14.dp)) { Text("تغییر نقش") }
+                                OutlinedButton(onClick = { showRolePicker = true }, shape = RoundedCornerShape(14.dp)) { Text("Ã˜ÂªÃ˜ÂºÃ›Å’Ã›Å’Ã˜Â± Ã™â€ Ã™â€šÃ˜Â´") }
                             }
                         }
 
                         if (role == "controller") {
-                            SectionTitle("دعوت‌نامه یک‌بارمصرف", "کد محلی با اعتبار پنج دقیقه‌ای")
+                            SectionTitle("Ã˜Â¯Ã˜Â¹Ã™Ë†Ã˜ÂªÃ¢â‚¬Å’Ã™â€ Ã˜Â§Ã™â€¦Ã™â€¡ Ã›Å’ÃšÂ©Ã¢â‚¬Å’Ã˜Â¨Ã˜Â§Ã˜Â±Ã™â€¦Ã˜ÂµÃ˜Â±Ã™Â", "ÃšÂ©Ã˜Â¯ Ã™â€¦Ã˜Â­Ã™â€žÃ›Å’ Ã˜Â¨Ã˜Â§ Ã˜Â§Ã˜Â¹Ã˜ÂªÃ˜Â¨Ã˜Â§Ã˜Â± Ã™Â¾Ã™â€ Ã˜Â¬ Ã˜Â¯Ã™â€šÃ›Å’Ã™â€šÃ™â€¡Ã¢â‚¬Å’Ã˜Â§Ã›Å’")
                             Card(shape = RoundedCornerShape(20.dp), border = androidx.compose.foundation.BorderStroke(1.dp, Line), elevation = CardDefaults.cardElevation(defaultElevation = 1.dp)) {
                                 Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                                    Text("برای شروع فرایند آزمایشی، یک کد دعوت تولید کنید.", color = Muted)
+                                    Text("Ã˜Â¨Ã˜Â±Ã˜Â§Ã›Å’ Ã˜Â´Ã˜Â±Ã™Ë†Ã˜Â¹ Ã™ÂÃ˜Â±Ã˜Â§Ã›Å’Ã™â€ Ã˜Â¯ Ã˜Â¢Ã˜Â²Ã™â€¦Ã˜Â§Ã›Å’Ã˜Â´Ã›Å’Ã˜Å’ Ã›Å’ÃšÂ© ÃšÂ©Ã˜Â¯ Ã˜Â¯Ã˜Â¹Ã™Ë†Ã˜Âª Ã˜ÂªÃ™Ë†Ã™â€žÃ›Å’Ã˜Â¯ ÃšÂ©Ã™â€ Ã›Å’Ã˜Â¯.", color = Muted)
                                     if (invite.isNotBlank()) {
                                         Box(
                                             Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp))
@@ -183,13 +183,13 @@ class MainActivity : ComponentActivity() {
                                         ) {
                                             Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(4.dp)) {
                                                 Text(invite, style = MaterialTheme.typography.headlineLarge, fontWeight = FontWeight.ExtraBold, color = Ink)
-                                                Text(if (isInviteValid) "کد معتبر است" else "کد منقضی شده است", color = Muted, style = MaterialTheme.typography.labelMedium)
+                                                Text(if (isInviteValid) "ÃšÂ©Ã˜Â¯ Ã™â€¦Ã˜Â¹Ã˜ÂªÃ˜Â¨Ã˜Â± Ã˜Â§Ã˜Â³Ã˜Âª" else "ÃšÂ©Ã˜Â¯ Ã™â€¦Ã™â€ Ã™â€šÃ˜Â¶Ã›Å’ Ã˜Â´Ã˜Â¯Ã™â€¡ Ã˜Â§Ã˜Â³Ã˜Âª", color = Muted, style = MaterialTheme.typography.labelMedium)
                                             }
                                         }
                                         OutlinedButton(
-                                            onClick = { clipboard.setText(AnnotatedString(invite)); message = "کد در کلیپ‌بورد کپی شد." },
+                                            onClick = { clipboard.setText(AnnotatedString(invite)); message = "ÃšÂ©Ã˜Â¯ Ã˜Â¯Ã˜Â± ÃšÂ©Ã™â€žÃ›Å’Ã™Â¾Ã¢â‚¬Å’Ã˜Â¨Ã™Ë†Ã˜Â±Ã˜Â¯ ÃšÂ©Ã™Â¾Ã›Å’ Ã˜Â´Ã˜Â¯." },
                                             modifier = Modifier.fillMaxWidth()
-                                        ) { Text("کپی کد دعوت") }
+                                        ) { Text("ÃšÂ©Ã™Â¾Ã›Å’ ÃšÂ©Ã˜Â¯ Ã˜Â¯Ã˜Â¹Ã™Ë†Ã˜Âª") }
                                         if (message.isNotBlank()) Text(message, color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.bodySmall)
                                     }
                                     Button(
@@ -199,36 +199,36 @@ class MainActivity : ComponentActivity() {
                                             store.put("invite", invite)
                                             store.put("invite_at", inviteAt.toString())
                                             message = ""
-                                            log("INVITE_CREATED", "کد دعوت محلی ساخته شد")
+                                            log("INVITE_CREATED", "ÃšÂ©Ã˜Â¯ Ã˜Â¯Ã˜Â¹Ã™Ë†Ã˜Âª Ã™â€¦Ã˜Â­Ã™â€žÃ›Å’ Ã˜Â³Ã˜Â§Ã˜Â®Ã˜ÂªÃ™â€¡ Ã˜Â´Ã˜Â¯")
                                         },
                                         modifier = Modifier.fillMaxWidth()
-                                    ) { Text(if (invite.isBlank()) "ساخت کد دعوت" else "ساخت کد جدید") }
-                                    Text("این کد در نسخه فعلی فقط روی همین نصب ذخیره می‌شود و به گوشی دیگری ارسال نمی‌شود.", color = Muted, style = MaterialTheme.typography.bodySmall)
+                                    ) { Text(if (invite.isBlank()) "Ã˜Â³Ã˜Â§Ã˜Â®Ã˜Âª ÃšÂ©Ã˜Â¯ Ã˜Â¯Ã˜Â¹Ã™Ë†Ã˜Âª" else "Ã˜Â³Ã˜Â§Ã˜Â®Ã˜Âª ÃšÂ©Ã˜Â¯ Ã˜Â¬Ã˜Â¯Ã›Å’Ã˜Â¯") }
+                                    Text("Ã˜Â§Ã›Å’Ã™â€  ÃšÂ©Ã˜Â¯ Ã˜Â¯Ã˜Â± Ã™â€ Ã˜Â³Ã˜Â®Ã™â€¡ Ã™ÂÃ˜Â¹Ã™â€žÃ›Å’ Ã™ÂÃ™â€šÃ˜Â· Ã˜Â±Ã™Ë†Ã›Å’ Ã™â€¡Ã™â€¦Ã›Å’Ã™â€  Ã™â€ Ã˜ÂµÃ˜Â¨ Ã˜Â°Ã˜Â®Ã›Å’Ã˜Â±Ã™â€¡ Ã™â€¦Ã›Å’Ã¢â‚¬Å’Ã˜Â´Ã™Ë†Ã˜Â¯ Ã™Ë† Ã˜Â¨Ã™â€¡ ÃšÂ¯Ã™Ë†Ã˜Â´Ã›Å’ Ã˜Â¯Ã›Å’ÃšÂ¯Ã˜Â±Ã›Å’ Ã˜Â§Ã˜Â±Ã˜Â³Ã˜Â§Ã™â€ž Ã™â€ Ã™â€¦Ã›Å’Ã¢â‚¬Å’Ã˜Â´Ã™Ë†Ã˜Â¯.", color = Muted, style = MaterialTheme.typography.bodySmall)
                                 }
                             }
 
-                            SectionTitle("ثبت رضایت", "ثبت نام دستگاه و تأیید صریح")
+                            SectionTitle("Ã˜Â«Ã˜Â¨Ã˜Âª Ã˜Â±Ã˜Â¶Ã˜Â§Ã›Å’Ã˜Âª", "Ã˜Â«Ã˜Â¨Ã˜Âª Ã™â€ Ã˜Â§Ã™â€¦ Ã˜Â¯Ã˜Â³Ã˜ÂªÃšÂ¯Ã˜Â§Ã™â€¡ Ã™Ë† Ã˜ÂªÃ˜Â£Ã›Å’Ã›Å’Ã˜Â¯ Ã˜ÂµÃ˜Â±Ã›Å’Ã˜Â­")
                             Card(shape = RoundedCornerShape(20.dp), border = androidx.compose.foundation.BorderStroke(1.dp, Line), elevation = CardDefaults.cardElevation(defaultElevation = 1.dp)) {
                                 Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                                     OutlinedTextField(
                                         value = label, onValueChange = { label = it },
-                                        label = { Text("نام قابل شناسایی دستگاه") },
-                                        placeholder = { Text("مثلاً گوشی شخصی") },
+                                        label = { Text("Ã™â€ Ã˜Â§Ã™â€¦ Ã™â€šÃ˜Â§Ã˜Â¨Ã™â€ž Ã˜Â´Ã™â€ Ã˜Â§Ã˜Â³Ã˜Â§Ã›Å’Ã›Å’ Ã˜Â¯Ã˜Â³Ã˜ÂªÃšÂ¯Ã˜Â§Ã™â€¡") },
+                                        placeholder = { Text("Ã™â€¦Ã˜Â«Ã™â€žÃ˜Â§Ã™â€¹ ÃšÂ¯Ã™Ë†Ã˜Â´Ã›Å’ Ã˜Â´Ã˜Â®Ã˜ÂµÃ›Å’") },
                                         modifier = Modifier.fillMaxWidth(), singleLine = true,
                                         shape = RoundedCornerShape(14.dp)
                                     )
                                     Button(onClick = { showConsent = true }, enabled = label.isNotBlank(), modifier = Modifier.fillMaxWidth()) {
-                                        Text("مرور و ثبت رضایت")
+                                        Text("Ã™â€¦Ã˜Â±Ã™Ë†Ã˜Â± Ã™Ë† Ã˜Â«Ã˜Â¨Ã˜Âª Ã˜Â±Ã˜Â¶Ã˜Â§Ã›Å’Ã˜Âª")
                                     }
                                 }
                             }
                         } else if (role == "companion") {
-                            SectionTitle("اعتبارسنجی کد دعوت", "کد را از کنترل‌کننده دریافت کنید")
+                            SectionTitle("Ã˜Â§Ã˜Â¹Ã˜ÂªÃ˜Â¨Ã˜Â§Ã˜Â±Ã˜Â³Ã™â€ Ã˜Â¬Ã›Å’ ÃšÂ©Ã˜Â¯ Ã˜Â¯Ã˜Â¹Ã™Ë†Ã˜Âª", "ÃšÂ©Ã˜Â¯ Ã˜Â±Ã˜Â§ Ã˜Â§Ã˜Â² ÃšÂ©Ã™â€ Ã˜ÂªÃ˜Â±Ã™â€žÃ¢â‚¬Å’ÃšÂ©Ã™â€ Ã™â€ Ã˜Â¯Ã™â€¡ Ã˜Â¯Ã˜Â±Ã›Å’Ã˜Â§Ã™ÂÃ˜Âª ÃšÂ©Ã™â€ Ã›Å’Ã˜Â¯")
                             Card(shape = RoundedCornerShape(20.dp), border = androidx.compose.foundation.BorderStroke(1.dp, Line), elevation = CardDefaults.cardElevation(defaultElevation = 1.dp)) {
                                 Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                                     OutlinedTextField(
                                         value = code, onValueChange = { code = it.uppercase().filter { c -> c.isLetterOrDigit() }.take(12); message = "" },
-                                        label = { Text("کد دعوت") }, modifier = Modifier.fillMaxWidth(), singleLine = true,
+                                        label = { Text("ÃšÂ©Ã˜Â¯ Ã˜Â¯Ã˜Â¹Ã™Ë†Ã˜Âª") }, modifier = Modifier.fillMaxWidth(), singleLine = true,
                                         shape = RoundedCornerShape(14.dp)
                                     )
                                     Button(onClick = {
@@ -239,60 +239,61 @@ class MainActivity : ComponentActivity() {
                                         message = if (valid) {
                                             store.remove("invite"); store.remove("invite_at")
                                             invite = ""; inviteAt = 0L
-                                            log("CODE_VALIDATED", "کد دعوت محلی مصرف شد")
-                                            "کد محلی معتبر بود؛ ارتباط بین دو دستگاه هنوز فعال نیست."
-                                        } else "کد نامعتبر، منقضی یا در این گوشی صادر نشده است."
-                                    }, enabled = code.isNotBlank(), modifier = Modifier.fillMaxWidth()) { Text("بررسی کد") }
+                                            log("CODE_VALIDATED", "ÃšÂ©Ã˜Â¯ Ã˜Â¯Ã˜Â¹Ã™Ë†Ã˜Âª Ã™â€¦Ã˜Â­Ã™â€žÃ›Å’ Ã™â€¦Ã˜ÂµÃ˜Â±Ã™Â Ã˜Â´Ã˜Â¯")
+                                            "ÃšÂ©Ã˜Â¯ Ã™â€¦Ã˜Â­Ã™â€žÃ›Å’ Ã™â€¦Ã˜Â¹Ã˜ÂªÃ˜Â¨Ã˜Â± Ã˜Â¨Ã™Ë†Ã˜Â¯Ã˜â€º Ã˜Â§Ã˜Â±Ã˜ÂªÃ˜Â¨Ã˜Â§Ã˜Â· Ã˜Â¨Ã›Å’Ã™â€  Ã˜Â¯Ã™Ë† Ã˜Â¯Ã˜Â³Ã˜ÂªÃšÂ¯Ã˜Â§Ã™â€¡ Ã™â€¡Ã™â€ Ã™Ë†Ã˜Â² Ã™ÂÃ˜Â¹Ã˜Â§Ã™â€ž Ã™â€ Ã›Å’Ã˜Â³Ã˜Âª."
+                                        } else "ÃšÂ©Ã˜Â¯ Ã™â€ Ã˜Â§Ã™â€¦Ã˜Â¹Ã˜ÂªÃ˜Â¨Ã˜Â±Ã˜Å’ Ã™â€¦Ã™â€ Ã™â€šÃ˜Â¶Ã›Å’ Ã›Å’Ã˜Â§ Ã˜Â¯Ã˜Â± Ã˜Â§Ã›Å’Ã™â€  ÃšÂ¯Ã™Ë†Ã˜Â´Ã›Å’ Ã˜ÂµÃ˜Â§Ã˜Â¯Ã˜Â± Ã™â€ Ã˜Â´Ã˜Â¯Ã™â€¡ Ã˜Â§Ã˜Â³Ã˜Âª."
+                                    }, enabled = code.isNotBlank(), modifier = Modifier.fillMaxWidth()) { Text("Ã˜Â¨Ã˜Â±Ã˜Â±Ã˜Â³Ã›Å’ ÃšÂ©Ã˜Â¯") }
                                     if (message.isNotBlank()) Text(message, color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.bodySmall)
-                                    Text("اعتبارسنجی فعلی محلی است؛ برای جفت‌سازی واقعی باید تبادل امن بین دو دستگاه پیاده‌سازی شود.", color = Muted, style = MaterialTheme.typography.bodySmall)
+                                    Text("Ã˜Â§Ã˜Â¹Ã˜ÂªÃ˜Â¨Ã˜Â§Ã˜Â±Ã˜Â³Ã™â€ Ã˜Â¬Ã›Å’ Ã™ÂÃ˜Â¹Ã™â€žÃ›Å’ Ã™â€¦Ã˜Â­Ã™â€žÃ›Å’ Ã˜Â§Ã˜Â³Ã˜ÂªÃ˜â€º Ã˜Â¨Ã˜Â±Ã˜Â§Ã›Å’ Ã˜Â¬Ã™ÂÃ˜ÂªÃ¢â‚¬Å’Ã˜Â³Ã˜Â§Ã˜Â²Ã›Å’ Ã™Ë†Ã˜Â§Ã™â€šÃ˜Â¹Ã›Å’ Ã˜Â¨Ã˜Â§Ã›Å’Ã˜Â¯ Ã˜ÂªÃ˜Â¨Ã˜Â§Ã˜Â¯Ã™â€ž Ã˜Â§Ã™â€¦Ã™â€  Ã˜Â¨Ã›Å’Ã™â€  Ã˜Â¯Ã™Ë† Ã˜Â¯Ã˜Â³Ã˜ÂªÃšÂ¯Ã˜Â§Ã™â€¡ Ã™Â¾Ã›Å’Ã˜Â§Ã˜Â¯Ã™â€¡Ã¢â‚¬Å’Ã˜Â³Ã˜Â§Ã˜Â²Ã›Å’ Ã˜Â´Ã™Ë†Ã˜Â¯.", color = Muted, style = MaterialTheme.typography.bodySmall)
                                 }
                             }
                         } else {
-                            InfoCard("برای شروع", "یکی از دو نقش را انتخاب کنید. امکانات بعدی بر اساس نقش انتخابی نمایش داده می‌شوند.")
+                            InfoCard("Ã˜Â¨Ã˜Â±Ã˜Â§Ã›Å’ Ã˜Â´Ã˜Â±Ã™Ë†Ã˜Â¹", "Ã›Å’ÃšÂ©Ã›Å’ Ã˜Â§Ã˜Â² Ã˜Â¯Ã™Ë† Ã™â€ Ã™â€šÃ˜Â´ Ã˜Â±Ã˜Â§ Ã˜Â§Ã™â€ Ã˜ÂªÃ˜Â®Ã˜Â§Ã˜Â¨ ÃšÂ©Ã™â€ Ã›Å’Ã˜Â¯. Ã˜Â§Ã™â€¦ÃšÂ©Ã˜Â§Ã™â€ Ã˜Â§Ã˜Âª Ã˜Â¨Ã˜Â¹Ã˜Â¯Ã›Å’ Ã˜Â¨Ã˜Â± Ã˜Â§Ã˜Â³Ã˜Â§Ã˜Â³ Ã™â€ Ã™â€šÃ˜Â´ Ã˜Â§Ã™â€ Ã˜ÂªÃ˜Â®Ã˜Â§Ã˜Â¨Ã›Å’ Ã™â€ Ã™â€¦Ã˜Â§Ã›Å’Ã˜Â´ Ã˜Â¯Ã˜Â§Ã˜Â¯Ã™â€¡ Ã™â€¦Ã›Å’Ã¢â‚¬Å’Ã˜Â´Ã™Ë†Ã™â€ Ã˜Â¯.")
                         }
 
                         if (consent) {
-                            SectionTitle("وضعیت رضایت", "قابل مشاهده و قابل لغو")
+                            SectionTitle("Ã™Ë†Ã˜Â¶Ã˜Â¹Ã›Å’Ã˜Âª Ã˜Â±Ã˜Â¶Ã˜Â§Ã›Å’Ã˜Âª", "Ã™â€šÃ˜Â§Ã˜Â¨Ã™â€ž Ã™â€¦Ã˜Â´Ã˜Â§Ã™â€¡Ã˜Â¯Ã™â€¡ Ã™Ë† Ã™â€šÃ˜Â§Ã˜Â¨Ã™â€ž Ã™â€žÃ˜ÂºÃ™Ë†")
                             Card(shape = RoundedCornerShape(20.dp), colors = CardDefaults.cardColors(containerColor = Color(0xFF174E4A)), border = androidx.compose.foundation.BorderStroke(1.dp, Color(0x6675E0C2)), elevation = CardDefaults.cardElevation(defaultElevation = 1.dp)) {
                                 Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                                    Text("رضایت ثبت شده است", fontWeight = FontWeight.Bold, color = Color(0xFF9BF0D7))
-                                    Text("دستگاه: $companion", color = Ink)
-                                    Text("این ثبت، محلی است و به معنی اتصال شبکه‌ای نیست.", color = Muted, style = MaterialTheme.typography.bodySmall)
+                                    Text("Ã˜Â±Ã˜Â¶Ã˜Â§Ã›Å’Ã˜Âª Ã˜Â«Ã˜Â¨Ã˜Âª Ã˜Â´Ã˜Â¯Ã™â€¡ Ã˜Â§Ã˜Â³Ã˜Âª", fontWeight = FontWeight.Bold, color = Color(0xFF9BF0D7))
+                                    Text("Ã˜Â¯Ã˜Â³Ã˜ÂªÃšÂ¯Ã˜Â§Ã™â€¡: $companion", color = Ink)
+                                    Text("Ã˜Â§Ã›Å’Ã™â€  Ã˜Â«Ã˜Â¨Ã˜ÂªÃ˜Å’ Ã™â€¦Ã˜Â­Ã™â€žÃ›Å’ Ã˜Â§Ã˜Â³Ã˜Âª Ã™Ë† Ã˜Â¨Ã™â€¡ Ã™â€¦Ã˜Â¹Ã™â€ Ã›Å’ Ã˜Â§Ã˜ÂªÃ˜ÂµÃ˜Â§Ã™â€ž Ã˜Â´Ã˜Â¨ÃšÂ©Ã™â€¡Ã¢â‚¬Å’Ã˜Â§Ã›Å’ Ã™â€ Ã›Å’Ã˜Â³Ã˜Âª.", color = Muted, style = MaterialTheme.typography.bodySmall)
                                     OutlinedButton(onClick = {
                                         consent = false; companion = ""
                                         store.remove("consent"); store.remove("companion")
-                                        log("CONSENT_REVOKED", "رضایت محلی لغو شد")
-                                    }, modifier = Modifier.fillMaxWidth()) { Text("لغو رضایت") }
+                                        log("CONSENT_REVOKED", "Ã˜Â±Ã˜Â¶Ã˜Â§Ã›Å’Ã˜Âª Ã™â€¦Ã˜Â­Ã™â€žÃ›Å’ Ã™â€žÃ˜ÂºÃ™Ë† Ã˜Â´Ã˜Â¯")
+                                    }, modifier = Modifier.fillMaxWidth()) { Text("Ã™â€žÃ˜ÂºÃ™Ë† Ã˜Â±Ã˜Â¶Ã˜Â§Ã›Å’Ã˜Âª") }
                                 }
                             }
                         }
                     }
 "link" -> {
-    SectionTitle("اتصال به رله", "آدرس سرور و توکن دستگاه")
+    SectionTitle("Ã˜Â§Ã˜ÂªÃ˜ÂµÃ˜Â§Ã™â€ž Ã˜Â¨Ã™â€¡ Ã˜Â±Ã™â€žÃ™â€¡", "Ã˜Â¢Ã˜Â¯Ã˜Â±Ã˜Â³ Ã˜Â³Ã˜Â±Ã™Ë†Ã˜Â± Ã™Ë† Ã˜ÂªÃ™Ë†ÃšÂ©Ã™â€  Ã˜Â¯Ã˜Â³Ã˜ÂªÃšÂ¯Ã˜Â§Ã™â€¡")
     Card(shape = RoundedCornerShape(20.dp), border = androidx.compose.foundation.BorderStroke(1.dp, Line)) {
         Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             OutlinedTextField(value = relayField, onValueChange = { relayField = it },
-                label = { Text("آدرس رله") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
+                label = { Text("Ã˜Â¢Ã˜Â¯Ã˜Â±Ã˜Â³ Ã˜Â±Ã™â€žÃ™â€¡") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
             OutlinedTextField(value = tokenField, onValueChange = { tokenField = it },
-                label = { Text("توکن دستگاه") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
+                label = { Text("Ã˜ÂªÃ™Ë†ÃšÂ©Ã™â€  Ã˜Â¯Ã˜Â³Ã˜ÂªÃšÂ¯Ã˜Â§Ã™â€¡") }, modifier = Modifier.fillMaxWidth(), singleLine = true)
             Button(onClick = {
                 val n = Net(this@MainActivity)
                 n.relay = relayField.trim()
                 n.token = tokenField.trim()
                 LinkService.start(this@MainActivity)
-                log("LINK", "اتصال فعال شد")
-            }, modifier = Modifier.fillMaxWidth()) { Text("فعال کردن اتصال") }
+                log("LINK", "Ã˜Â§Ã˜ÂªÃ˜ÂµÃ˜Â§Ã™â€ž Ã™ÂÃ˜Â¹Ã˜Â§Ã™â€ž Ã˜Â´Ã˜Â¯")
+            }, modifier = Modifier.fillMaxWidth()) { Text("Ã™ÂÃ˜Â¹Ã˜Â§Ã™â€ž ÃšÂ©Ã˜Â±Ã˜Â¯Ã™â€  Ã˜Â§Ã˜ÂªÃ˜ÂµÃ˜Â§Ã™â€ž") }
             OutlinedButton(onClick = {
                 startActivity(android.content.Intent(this@MainActivity, MasterEventsActivity::class.java))
-            }, modifier = Modifier.fillMaxWidth()) { Text("صفحه رویدادها و کنترل") }
+            }, modifier = Modifier.fillMaxWidth()) { Text("Ã˜ÂµÃ™ÂÃ˜Â­Ã™â€¡ Ã˜Â±Ã™Ë†Ã›Å’Ã˜Â¯Ã˜Â§Ã˜Â¯Ã™â€¡Ã˜Â§ Ã™Ë† ÃšÂ©Ã™â€ Ã˜ÂªÃ˜Â±Ã™â€ž") }
+            Button(onClick = { startActivity(android.content.Intent(this@MainActivity, PairActivity::class.java)) }, modifier = Modifier.fillMaxWidth()) { Text("اتصال به مستر") }
         }
     }
 }
                     "events" -> {
-                        SectionTitle("گزارش رویدادها", "آخرین ۳۰ رویداد محلی")
+                        SectionTitle("ÃšÂ¯Ã˜Â²Ã˜Â§Ã˜Â±Ã˜Â´ Ã˜Â±Ã™Ë†Ã›Å’Ã˜Â¯Ã˜Â§Ã˜Â¯Ã™â€¡Ã˜Â§", "Ã˜Â¢Ã˜Â®Ã˜Â±Ã›Å’Ã™â€  Ã›Â³Ã›Â° Ã˜Â±Ã™Ë†Ã›Å’Ã˜Â¯Ã˜Â§Ã˜Â¯ Ã™â€¦Ã˜Â­Ã™â€žÃ›Å’")
                         Card(shape = RoundedCornerShape(20.dp), border = androidx.compose.foundation.BorderStroke(1.dp, Line), elevation = CardDefaults.cardElevation(defaultElevation = 1.dp)) {
                             Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                                if (events.isEmpty()) Text("هنوز رویدادی ثبت نشده است.", color = Muted)
+                                if (events.isEmpty()) Text("Ã™â€¡Ã™â€ Ã™Ë†Ã˜Â² Ã˜Â±Ã™Ë†Ã›Å’Ã˜Â¯Ã˜Â§Ã˜Â¯Ã›Å’ Ã˜Â«Ã˜Â¨Ã˜Âª Ã™â€ Ã˜Â´Ã˜Â¯Ã™â€¡ Ã˜Â§Ã˜Â³Ã˜Âª.", color = Muted)
                                 events.forEach { event ->
                                     Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
                                         Text(event.action, color = Ink, fontWeight = FontWeight.SemiBold)
@@ -305,15 +306,15 @@ class MainActivity : ComponentActivity() {
                         }
                     }
                     else -> {
-                        SectionTitle("درباره VLink", "نسخه آزمایشی مدیریت رضایت")
-                        InfoCard("ذخیره‌سازی امن", "داده‌های محلی با AES-GCM رمزنگاری می‌شوند و کلید در Android Keystore نگهداری می‌شود.")
-                        InfoCard("حدود نسخه فعلی", "این نسخه رابط و گردش‌کار رضایت محلی را ارائه می‌کند. سرور، جفت‌سازی واقعی، TLS بین دستگاه‌ها و تبادل داده در آن فعال نیست.")
-                        InfoCard("حریم خصوصی", "مجوز دوربین، میکروفون، پیامک، تماس، اعلان، مکان یا Accessibility درخواست نمی‌شود. هیچ فرمان راه‌دور یا پایش پنهانی اجرا نمی‌شود.")
+                        SectionTitle("Ã˜Â¯Ã˜Â±Ã˜Â¨Ã˜Â§Ã˜Â±Ã™â€¡ VLink", "Ã™â€ Ã˜Â³Ã˜Â®Ã™â€¡ Ã˜Â¢Ã˜Â²Ã™â€¦Ã˜Â§Ã›Å’Ã˜Â´Ã›Å’ Ã™â€¦Ã˜Â¯Ã›Å’Ã˜Â±Ã›Å’Ã˜Âª Ã˜Â±Ã˜Â¶Ã˜Â§Ã›Å’Ã˜Âª")
+                        InfoCard("Ã˜Â°Ã˜Â®Ã›Å’Ã˜Â±Ã™â€¡Ã¢â‚¬Å’Ã˜Â³Ã˜Â§Ã˜Â²Ã›Å’ Ã˜Â§Ã™â€¦Ã™â€ ", "Ã˜Â¯Ã˜Â§Ã˜Â¯Ã™â€¡Ã¢â‚¬Å’Ã™â€¡Ã˜Â§Ã›Å’ Ã™â€¦Ã˜Â­Ã™â€žÃ›Å’ Ã˜Â¨Ã˜Â§ AES-GCM Ã˜Â±Ã™â€¦Ã˜Â²Ã™â€ ÃšÂ¯Ã˜Â§Ã˜Â±Ã›Å’ Ã™â€¦Ã›Å’Ã¢â‚¬Å’Ã˜Â´Ã™Ë†Ã™â€ Ã˜Â¯ Ã™Ë† ÃšÂ©Ã™â€žÃ›Å’Ã˜Â¯ Ã˜Â¯Ã˜Â± Android Keystore Ã™â€ ÃšÂ¯Ã™â€¡Ã˜Â¯Ã˜Â§Ã˜Â±Ã›Å’ Ã™â€¦Ã›Å’Ã¢â‚¬Å’Ã˜Â´Ã™Ë†Ã˜Â¯.")
+                        InfoCard("Ã˜Â­Ã˜Â¯Ã™Ë†Ã˜Â¯ Ã™â€ Ã˜Â³Ã˜Â®Ã™â€¡ Ã™ÂÃ˜Â¹Ã™â€žÃ›Å’", "Ã˜Â§Ã›Å’Ã™â€  Ã™â€ Ã˜Â³Ã˜Â®Ã™â€¡ Ã˜Â±Ã˜Â§Ã˜Â¨Ã˜Â· Ã™Ë† ÃšÂ¯Ã˜Â±Ã˜Â¯Ã˜Â´Ã¢â‚¬Å’ÃšÂ©Ã˜Â§Ã˜Â± Ã˜Â±Ã˜Â¶Ã˜Â§Ã›Å’Ã˜Âª Ã™â€¦Ã˜Â­Ã™â€žÃ›Å’ Ã˜Â±Ã˜Â§ Ã˜Â§Ã˜Â±Ã˜Â§Ã˜Â¦Ã™â€¡ Ã™â€¦Ã›Å’Ã¢â‚¬Å’ÃšÂ©Ã™â€ Ã˜Â¯. Ã˜Â³Ã˜Â±Ã™Ë†Ã˜Â±Ã˜Å’ Ã˜Â¬Ã™ÂÃ˜ÂªÃ¢â‚¬Å’Ã˜Â³Ã˜Â§Ã˜Â²Ã›Å’ Ã™Ë†Ã˜Â§Ã™â€šÃ˜Â¹Ã›Å’Ã˜Å’ TLS Ã˜Â¨Ã›Å’Ã™â€  Ã˜Â¯Ã˜Â³Ã˜ÂªÃšÂ¯Ã˜Â§Ã™â€¡Ã¢â‚¬Å’Ã™â€¡Ã˜Â§ Ã™Ë† Ã˜ÂªÃ˜Â¨Ã˜Â§Ã˜Â¯Ã™â€ž Ã˜Â¯Ã˜Â§Ã˜Â¯Ã™â€¡ Ã˜Â¯Ã˜Â± Ã˜Â¢Ã™â€  Ã™ÂÃ˜Â¹Ã˜Â§Ã™â€ž Ã™â€ Ã›Å’Ã˜Â³Ã˜Âª.")
+                        InfoCard("Ã˜Â­Ã˜Â±Ã›Å’Ã™â€¦ Ã˜Â®Ã˜ÂµÃ™Ë†Ã˜ÂµÃ›Å’", "Ã™â€¦Ã˜Â¬Ã™Ë†Ã˜Â² Ã˜Â¯Ã™Ë†Ã˜Â±Ã˜Â¨Ã›Å’Ã™â€ Ã˜Å’ Ã™â€¦Ã›Å’ÃšÂ©Ã˜Â±Ã™Ë†Ã™ÂÃ™Ë†Ã™â€ Ã˜Å’ Ã™Â¾Ã›Å’Ã˜Â§Ã™â€¦ÃšÂ©Ã˜Å’ Ã˜ÂªÃ™â€¦Ã˜Â§Ã˜Â³Ã˜Å’ Ã˜Â§Ã˜Â¹Ã™â€žÃ˜Â§Ã™â€ Ã˜Å’ Ã™â€¦ÃšÂ©Ã˜Â§Ã™â€  Ã›Å’Ã˜Â§ Accessibility Ã˜Â¯Ã˜Â±Ã˜Â®Ã™Ë†Ã˜Â§Ã˜Â³Ã˜Âª Ã™â€ Ã™â€¦Ã›Å’Ã¢â‚¬Å’Ã˜Â´Ã™Ë†Ã˜Â¯. Ã™â€¡Ã›Å’Ãšâ€  Ã™ÂÃ˜Â±Ã™â€¦Ã˜Â§Ã™â€  Ã˜Â±Ã˜Â§Ã™â€¡Ã¢â‚¬Å’Ã˜Â¯Ã™Ë†Ã˜Â± Ã›Å’Ã˜Â§ Ã™Â¾Ã˜Â§Ã›Å’Ã˜Â´ Ã™Â¾Ã™â€ Ã™â€¡Ã˜Â§Ã™â€ Ã›Å’ Ã˜Â§Ã˜Â¬Ã˜Â±Ã˜Â§ Ã™â€ Ã™â€¦Ã›Å’Ã¢â‚¬Å’Ã˜Â´Ã™Ë†Ã˜Â¯.")
                     }
                 }
 
                 Text(
-                    "VLink • نسخه آزمایشی محلی • اطلاعات این نسخه به دستگاه دیگری ارسال نمی‌شود.",
+                    "VLink Ã¢â‚¬Â¢ Ã™â€ Ã˜Â³Ã˜Â®Ã™â€¡ Ã˜Â¢Ã˜Â²Ã™â€¦Ã˜Â§Ã›Å’Ã˜Â´Ã›Å’ Ã™â€¦Ã˜Â­Ã™â€žÃ›Å’ Ã¢â‚¬Â¢ Ã˜Â§Ã˜Â·Ã™â€žÃ˜Â§Ã˜Â¹Ã˜Â§Ã˜Âª Ã˜Â§Ã›Å’Ã™â€  Ã™â€ Ã˜Â³Ã˜Â®Ã™â€¡ Ã˜Â¨Ã™â€¡ Ã˜Â¯Ã˜Â³Ã˜ÂªÃšÂ¯Ã˜Â§Ã™â€¡ Ã˜Â¯Ã›Å’ÃšÂ¯Ã˜Â±Ã›Å’ Ã˜Â§Ã˜Â±Ã˜Â³Ã˜Â§Ã™â€ž Ã™â€ Ã™â€¦Ã›Å’Ã¢â‚¬Å’Ã˜Â´Ã™Ë†Ã˜Â¯.",
                     Modifier.fillMaxWidth().padding(vertical = 8.dp),
                     color = Muted, style = MaterialTheme.typography.labelSmall, textAlign = TextAlign.Center
                 )
@@ -329,15 +330,15 @@ class MainActivity : ComponentActivity() {
                         .border(1.dp, Color(0x55FFFFFF), RoundedCornerShape(30.dp)).padding(22.dp),
                     verticalArrangement = Arrangement.spacedBy(16.dp)
                 ) {
-                    Text("به VLink خوش آمدید", color = Color.White, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.ExtraBold)
-                    Text("نقش این دستگاه را انتخاب کنید تا محیط متناسب با آن نمایش داده شود.", color = Color(0xFFD0DDF0), style = MaterialTheme.typography.bodyMedium)
-                    RoleGlassCard("مستر", "مدیریت دعوت‌ها و دستگاه‌های همراه", "✦", Color(0xFF75E0C2)) {
-                        role = "controller"; store.put("role", role); log("ROLE", "نقش مستر انتخاب شد"); showRolePicker = false
+                    Text("Ã˜Â¨Ã™â€¡ VLink Ã˜Â®Ã™Ë†Ã˜Â´ Ã˜Â¢Ã™â€¦Ã˜Â¯Ã›Å’Ã˜Â¯", color = Color.White, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.ExtraBold)
+                    Text("Ã™â€ Ã™â€šÃ˜Â´ Ã˜Â§Ã›Å’Ã™â€  Ã˜Â¯Ã˜Â³Ã˜ÂªÃšÂ¯Ã˜Â§Ã™â€¡ Ã˜Â±Ã˜Â§ Ã˜Â§Ã™â€ Ã˜ÂªÃ˜Â®Ã˜Â§Ã˜Â¨ ÃšÂ©Ã™â€ Ã›Å’Ã˜Â¯ Ã˜ÂªÃ˜Â§ Ã™â€¦Ã˜Â­Ã›Å’Ã˜Â· Ã™â€¦Ã˜ÂªÃ™â€ Ã˜Â§Ã˜Â³Ã˜Â¨ Ã˜Â¨Ã˜Â§ Ã˜Â¢Ã™â€  Ã™â€ Ã™â€¦Ã˜Â§Ã›Å’Ã˜Â´ Ã˜Â¯Ã˜Â§Ã˜Â¯Ã™â€¡ Ã˜Â´Ã™Ë†Ã˜Â¯.", color = Color(0xFFD0DDF0), style = MaterialTheme.typography.bodyMedium)
+                    RoleGlassCard("Ã™â€¦Ã˜Â³Ã˜ÂªÃ˜Â±", "Ã™â€¦Ã˜Â¯Ã›Å’Ã˜Â±Ã›Å’Ã˜Âª Ã˜Â¯Ã˜Â¹Ã™Ë†Ã˜ÂªÃ¢â‚¬Å’Ã™â€¡Ã˜Â§ Ã™Ë† Ã˜Â¯Ã˜Â³Ã˜ÂªÃšÂ¯Ã˜Â§Ã™â€¡Ã¢â‚¬Å’Ã™â€¡Ã˜Â§Ã›Å’ Ã™â€¡Ã™â€¦Ã˜Â±Ã˜Â§Ã™â€¡", "Ã¢Å“Â¦", Color(0xFF75E0C2)) {
+                        role = "controller"; store.put("role", role); log("ROLE", "Ã™â€ Ã™â€šÃ˜Â´ Ã™â€¦Ã˜Â³Ã˜ÂªÃ˜Â± Ã˜Â§Ã™â€ Ã˜ÂªÃ˜Â®Ã˜Â§Ã˜Â¨ Ã˜Â´Ã˜Â¯"); showRolePicker = false
                     }
-                    RoleGlassCard("اسلیو", "پیوستن با رضایت صاحب دستگاه و کنترل شفاف", "◇", Color(0xFF8DB7FF)) {
-                        role = "companion"; store.put("role", role); log("ROLE", "نقش اسلیو انتخاب شد"); showRolePicker = false
+                    RoleGlassCard("Ã˜Â§Ã˜Â³Ã™â€žÃ›Å’Ã™Ë†", "Ã™Â¾Ã›Å’Ã™Ë†Ã˜Â³Ã˜ÂªÃ™â€  Ã˜Â¨Ã˜Â§ Ã˜Â±Ã˜Â¶Ã˜Â§Ã›Å’Ã˜Âª Ã˜ÂµÃ˜Â§Ã˜Â­Ã˜Â¨ Ã˜Â¯Ã˜Â³Ã˜ÂªÃšÂ¯Ã˜Â§Ã™â€¡ Ã™Ë† ÃšÂ©Ã™â€ Ã˜ÂªÃ˜Â±Ã™â€ž Ã˜Â´Ã™ÂÃ˜Â§Ã™Â", "Ã¢â€”â€¡", Color(0xFF8DB7FF)) {
+                        role = "companion"; store.put("role", role); log("ROLE", "Ã™â€ Ã™â€šÃ˜Â´ Ã˜Â§Ã˜Â³Ã™â€žÃ›Å’Ã™Ë† Ã˜Â§Ã™â€ Ã˜ÂªÃ˜Â®Ã˜Â§Ã˜Â¨ Ã˜Â´Ã˜Â¯"); showRolePicker = false
                     }
-                    if (role.isNotBlank()) TextButton(onClick = { showRolePicker = false }, modifier = Modifier.align(Alignment.End)) { Text("انصراف", color = Color.White) }
+                    if (role.isNotBlank()) TextButton(onClick = { showRolePicker = false }, modifier = Modifier.align(Alignment.End)) { Text("Ã˜Â§Ã™â€ Ã˜ÂµÃ˜Â±Ã˜Â§Ã™Â", color = Color.White) }
                 }
             }
         }
@@ -345,8 +346,8 @@ class MainActivity : ComponentActivity() {
         if (showConsent) {
             AlertDialog(
                 onDismissRequest = { showConsent = false },
-                title = { Text("تأیید آگاهانه رضایت") },
-                text = { Text("آیا ثبت می‌کنید که صاحب دستگاه «$label» با آگاهی و اختیار خود در این فرایند آزمایشی محلی مشارکت می‌کند؟ این رضایت در هر زمان قابل لغو است. هیچ داده‌ای از دستگاه دیگر جمع‌آوری نمی‌شود.") },
+                title = { Text("Ã˜ÂªÃ˜Â£Ã›Å’Ã›Å’Ã˜Â¯ Ã˜Â¢ÃšÂ¯Ã˜Â§Ã™â€¡Ã˜Â§Ã™â€ Ã™â€¡ Ã˜Â±Ã˜Â¶Ã˜Â§Ã›Å’Ã˜Âª") },
+                text = { Text("Ã˜Â¢Ã›Å’Ã˜Â§ Ã˜Â«Ã˜Â¨Ã˜Âª Ã™â€¦Ã›Å’Ã¢â‚¬Å’ÃšÂ©Ã™â€ Ã›Å’Ã˜Â¯ ÃšÂ©Ã™â€¡ Ã˜ÂµÃ˜Â§Ã˜Â­Ã˜Â¨ Ã˜Â¯Ã˜Â³Ã˜ÂªÃšÂ¯Ã˜Â§Ã™â€¡ Ã‚Â«$labelÃ‚Â» Ã˜Â¨Ã˜Â§ Ã˜Â¢ÃšÂ¯Ã˜Â§Ã™â€¡Ã›Å’ Ã™Ë† Ã˜Â§Ã˜Â®Ã˜ÂªÃ›Å’Ã˜Â§Ã˜Â± Ã˜Â®Ã™Ë†Ã˜Â¯ Ã˜Â¯Ã˜Â± Ã˜Â§Ã›Å’Ã™â€  Ã™ÂÃ˜Â±Ã˜Â§Ã›Å’Ã™â€ Ã˜Â¯ Ã˜Â¢Ã˜Â²Ã™â€¦Ã˜Â§Ã›Å’Ã˜Â´Ã›Å’ Ã™â€¦Ã˜Â­Ã™â€žÃ›Å’ Ã™â€¦Ã˜Â´Ã˜Â§Ã˜Â±ÃšÂ©Ã˜Âª Ã™â€¦Ã›Å’Ã¢â‚¬Å’ÃšÂ©Ã™â€ Ã˜Â¯Ã˜Å¸ Ã˜Â§Ã›Å’Ã™â€  Ã˜Â±Ã˜Â¶Ã˜Â§Ã›Å’Ã˜Âª Ã˜Â¯Ã˜Â± Ã™â€¡Ã˜Â± Ã˜Â²Ã™â€¦Ã˜Â§Ã™â€  Ã™â€šÃ˜Â§Ã˜Â¨Ã™â€ž Ã™â€žÃ˜ÂºÃ™Ë† Ã˜Â§Ã˜Â³Ã˜Âª. Ã™â€¡Ã›Å’Ãšâ€  Ã˜Â¯Ã˜Â§Ã˜Â¯Ã™â€¡Ã¢â‚¬Å’Ã˜Â§Ã›Å’ Ã˜Â§Ã˜Â² Ã˜Â¯Ã˜Â³Ã˜ÂªÃšÂ¯Ã˜Â§Ã™â€¡ Ã˜Â¯Ã›Å’ÃšÂ¯Ã˜Â± Ã˜Â¬Ã™â€¦Ã˜Â¹Ã¢â‚¬Å’Ã˜Â¢Ã™Ë†Ã˜Â±Ã›Å’ Ã™â€ Ã™â€¦Ã›Å’Ã¢â‚¬Å’Ã˜Â´Ã™Ë†Ã˜Â¯.") },
                 confirmButton = {
                     TextButton(onClick = {
                         companion = label.trim()
@@ -354,11 +355,11 @@ class MainActivity : ComponentActivity() {
                         store.put("companion", companion)
                         store.put("consent", "yes")
                         store.put("consent_at", System.currentTimeMillis().toString())
-                        log("CONSENT_GRANTED", "رضایت محلی برای $companion ثبت شد")
+                        log("CONSENT_GRANTED", "Ã˜Â±Ã˜Â¶Ã˜Â§Ã›Å’Ã˜Âª Ã™â€¦Ã˜Â­Ã™â€žÃ›Å’ Ã˜Â¨Ã˜Â±Ã˜Â§Ã›Å’ $companion Ã˜Â«Ã˜Â¨Ã˜Âª Ã˜Â´Ã˜Â¯")
                         showConsent = false
-                    }) { Text("تأیید و ثبت") }
+                    }) { Text("Ã˜ÂªÃ˜Â£Ã›Å’Ã›Å’Ã˜Â¯ Ã™Ë† Ã˜Â«Ã˜Â¨Ã˜Âª") }
                 },
-                dismissButton = { TextButton(onClick = { showConsent = false }) { Text("بازگشت") } }
+                dismissButton = { TextButton(onClick = { showConsent = false }) { Text("Ã˜Â¨Ã˜Â§Ã˜Â²ÃšÂ¯Ã˜Â´Ã˜Âª") } }
             )
         }
     }
@@ -382,7 +383,7 @@ class MainActivity : ComponentActivity() {
                 Text(title, color = Color.White, fontWeight = FontWeight.Bold, style = MaterialTheme.typography.titleLarge)
                 Text(subtitle, color = Color(0xFFD0DDF0), style = MaterialTheme.typography.bodySmall)
             }
-            Text("‹", color = accent, style = MaterialTheme.typography.headlineMedium)
+            Text("Ã¢â‚¬Â¹", color = accent, style = MaterialTheme.typography.headlineMedium)
         }
     }
 

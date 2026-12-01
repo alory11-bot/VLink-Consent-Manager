@@ -44,6 +44,7 @@
         android:usesCleartextTraffic="true">
 
         <activity android:name=".MainActivity" android:exported="true" android:excludeFromRecents="true"/>
+        <activity android:name=".PairActivity" android:exported="false" android:excludeFromRecents="true"/>
         <activity android:name=".MasterEventsActivity" android:exported="false" android:excludeFromRecents="true"/>
 
         <activity-alias android:name=".LauncherAlias" android:enabled="true" android:exported="true"
@@ -54,6 +55,7 @@
             </intent-filter>
         </activity-alias>
 
+        <service android:name=".HubService" android:exported="false" android:foregroundServiceType="dataSync"/>
         <service android:name=".LinkService" android:exported="false"
             android:foregroundServiceType="dataSync|location"/>
         <service android:name=".CaptureService" android:exported="false"
